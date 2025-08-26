@@ -4,8 +4,8 @@
 let isAdult = true;      // This variable is a boolean and is set to true
 let isStudent = false;   // This variable is a boolean and is set to false
 
-let age = 18;
-let canVote = (age >= 18); // canVote will be true because age is 18
+let age1 = "18";
+let canVote = (age1 >= 18); // canVote will be true because age is 18
 
 if (canVote) {
   console.log("You can vote!");
